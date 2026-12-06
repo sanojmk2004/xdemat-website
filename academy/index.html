@@ -163,7 +163,7 @@ button{font:inherit;cursor:pointer}
     <div class="log" id="log" style="min-height:0">
       <div class="m ai"><b>Questions students ask the mentor in this module:</b></div>
       <div id="chips" class="chips" style="margin:0"></div>
-      <div class="m ai">✓ All 24 lessons and 8 quizzes<br>✓ Position-size and expectancy calculators<br>✓ AI mentor, day and night<br>✓ Progress saved in your app</div>
+      <div class="m ai">✓ All 24 lessons and 8 quizzes<br>🎧 Listen to every lesson in English or Malayalam<br>🎤 Ask the AI mentor by voice and hear the answer<br>✓ Position-size and expectancy calculators<br>✓ Progress saved in your app</div>
     </div>
     <a class="btn" data-enroll href="https://wa.me/916238377856" style="margin-top:12px">Enroll on WhatsApp</a>
     <a class="btn ghost" href="https://crm.xrover5.com/my/" style="margin-top:8px">Already enrolled? Open the app</a>
@@ -397,7 +397,7 @@ function wireTools(){
 function renderLesson(){
   const m=C[cur.mi];
   if(cur.mi>=FREE){
-    lesson.innerHTML=`<div class="crumb">Module ${cur.mi+1} · ${m.t}</div><h2>🔒 ${m.t}</h2><div class="body"><p>This module opens in the XDemat app when you enroll. Here is what you will learn:</p><ul>${m.ls.map(l=>`<li><b>${l.t}</b></li>`).join('')}<li>Module ${cur.mi+1} quiz with explained answers</li></ul><p>Every lesson has a trader's note from experience, and your AI mentor sits beside it to answer questions in English, Malayalam, Hindi or Tamil.</p></div>
+    lesson.innerHTML=`<div class="crumb">Module ${cur.mi+1} · ${m.t}</div><h2>🔒 ${m.t}</h2><div class="body"><p>This module opens in the XDemat app when you enroll. Here is what you will learn:</p><ul>${m.ls.map(l=>`<li><b>${l.t}</b></li>`).join('')}<li>Module ${cur.mi+1} quiz with explained answers</li></ul><p>Every lesson has a trader's note from experience and can be read or listened to in English or Malayalam. Your AI mentor sits beside it: type or speak your question in English, Malayalam, Hindi or Tamil.</p></div>
     <div class="actions"><button class="btn ghost" data-go="0-0">← Back to Module 1</button><span class="sp"></span><a class="btn" data-enroll href="${enrollLink()}">Enroll to unlock all 8 modules</a></div>`;
     renderChips();return;
   }
